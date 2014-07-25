@@ -14,7 +14,8 @@
 # Testing:
 1. Open browser and go to http://localhost:8080/
 2. It should display a page like this: 
-   //Todo: add image
+
+   ![](https://raw.githubusercontent.com/wiki/GridOPTICS/GOSS/kairosdb_running_test.JPG)
 
 # Notes:
 * By default Kairosdb uses H2 database and runs at 8080 port. To change any configuration go to  \path\to\kairosdb\conf and edit kairosdb.properties file.
