@@ -1,2 +1,2 @@
 * [Publications](wiki/publications)
-* [License](wiki/license)
+* [License](wiki/License)
