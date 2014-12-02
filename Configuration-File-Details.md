@@ -1,4 +1,4 @@
-GOSS has several configuration files that it needs to deal with in order to operate effectively.  In the karaf osgi environment these configuration files should be placed in $KARAF_HOME/etc.  
+GOSS has several configuration files that it needs to deal with in order to operate effectively.  In the karaf osgi environment these configuration files should be placed in $KARAF_HOME/etc.
 
 Mandatory configuration files:
 * pnnl.goss.core.cfg
