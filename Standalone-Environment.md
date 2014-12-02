@@ -1,0 +1,1 @@
+This page shows how to work with the standalone environment.
