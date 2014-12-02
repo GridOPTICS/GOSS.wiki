@@ -10,4 +10,3 @@ If you are using LDAP login:
 If you are using one of the different broker configuration files we provide:
 * pnnl-goss-activemq-broker.xml
 * pnnl-goss-activemq-broker-nosecurity.xml
-* pnnl.goss.activemq.server-default.cfg
