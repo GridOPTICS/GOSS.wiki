@@ -1,0 +1,1 @@
+Global configuration of datasources is available through a datasource configuration file.  This file is able to be passed on the command line to ServerMain.jar.  The configuration file uses the normal java properties file with the following conventions:
