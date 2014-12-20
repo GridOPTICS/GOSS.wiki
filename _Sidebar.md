@@ -1,3 +1,3 @@
 * [Publications](wiki/publications)
-* [License](wiki/License)
+* [GOSS License](wiki/PNNL License)
 * [Datasets] (wiki/Datasets)
