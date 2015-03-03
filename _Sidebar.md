@@ -1,5 +1,5 @@
 * How To Articles
-  * Setup Eclipse
+  * [Setup Eclipse](wiki/HowToSetupEclipseForOSGI)
   * Start a project
   * Register a datasource
   * Register a handler
