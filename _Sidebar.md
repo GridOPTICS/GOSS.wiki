@@ -1,6 +1,6 @@
 * How To Articles
   * [Setup Eclipse](How-To-Setup-Eclipse-For-OSGI)
-  * Start a project
+  * [Start a Project](How-To-Start-a-GOSS-Project)
   * Register a datasource
   * Register a handler
   * Create Integration Tests
