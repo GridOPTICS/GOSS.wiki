@@ -1,3 +1,4 @@
+* GOSS Project Workflow  
 * How To Articles
   * [Setup Eclipse](How-To-Setup-Eclipse-For-OSGI)
   * [Start a Project](How-To-Start-a-GOSS-Project)
