@@ -7,6 +7,7 @@
   * Create Integration Tests
   * Reference repositories
   * Configure Access Control
+* [ActiveMQ Notes](ActiveMQ-Notes)
 * [Publications](wiki/publications)
 * [GOSS License](wiki/PNNL-License)
 * [Datasets] (wiki/Datasets)
