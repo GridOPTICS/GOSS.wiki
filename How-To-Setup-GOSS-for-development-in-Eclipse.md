@@ -10,8 +10,10 @@ Now you can make changes to the development code.
 
 To test run the server:
 
-1. Open testest-runner.bndrun under pnnl.goss.core.tester
+1. Open tester-runner.bndrun under pnnl.goss.core.tester
 1. On top right corner click Run OSGi
+
+To change run arguments, open tester-runner.bndrun source and change properties under '-runproperties'.
 
 You will see the server starting log on console.
 
