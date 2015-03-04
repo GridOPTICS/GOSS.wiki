@@ -27,6 +27,7 @@ Minimal requirements for activemq-osgi (5.11.1) are as follows in the bnd.bnd no
 
 
 With apache shiro (activemq-shiro) also as a required identity (we use it explicitly for dealing with security for GOSS)
+
     -runrequires:  \
         osgi.identity;filter:='(&(osgi.identity=org.apache.felix.framework)(version>=4.2.1))',\
         osgi.identity;filter:='(osgi.identity=org.fusesource.stompjms.stompjms-client)',\
