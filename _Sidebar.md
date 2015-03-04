@@ -1,6 +1,6 @@
 * GOSS Project Workflow  
 * How To Articles
-  * [Setup Eclipse](How-To-Setup-Eclipse-For-OSGI)
+  * [Setup Eclipse](How-To-Setup-GOSS-Core development in Eclipse)
   * [Start a Project](How-To-Start-a-GOSS-Project)
   * Register a datasource
   * Register a handler
