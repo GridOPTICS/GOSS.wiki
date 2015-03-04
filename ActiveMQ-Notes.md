@@ -1,4 +1,4 @@
-Minimal requirements for activemq-osgi (5.11.1) are as follows in the bnd.bnd notation
+Minimal requirements for activemq-osgi (5.11.1) are as follows in the bnd.bnd notation for easy reference/copying. All of these are located in the [goss dependency repository](https://github.com/GridOPTICS/GOSS-Repository/tree/master/dependencies) or in the [amdatu repository](http://repository.amdatu.org/).
 
     -runrequires:  \
         osgi.identity;filter:='(&(osgi.identity=org.apache.felix.framework)(version>=4.2.1))',\
