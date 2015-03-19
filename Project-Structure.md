@@ -13,8 +13,7 @@ The root of each project should contain a .gitignore file with the following ite
     /.metadata/
     /.settings/
 
-In addition files in the cnf/releaserepo, cnf/buildrepo, cnf/cache and cnf/localrepo should not be checked in other than the original index.*. 
+In addition files in the cnf/releaserepo, cnf/buildrepo, and cnf/cache should not be checked in other than the original index.xml and index.xml.sha.  Files in cnf/localrepo should be checked in and should contain required dependencies for a specific project.  For example for goss-powergrid there is a dependency on groovy so that jar will be in the cnf/localrepo for the goss-powergrid project.  **NOTE you can't just copy the file into cnf/localrepo.  You must drag the bundle to the bndtools repository under Local.  Doing so will add the proper entries to the index.xml and re-sha the file as well.**
 
 PackageInfo files should be committed for exported packages.  This allows use to version the package information correctly across projects.
 
-_We need to discuss the policy for individual project dependencies and how we should deal with those_
