@@ -10,7 +10,9 @@ The root of each project should contain a .gitignore file with the following ite
     /reports/
     /generated/
     /RemoteSystemsTempFiles
-    /.metadata
-    /.settings
+    /.metadata/
+    /.settings/
 
-In addition files in the cnf/releaserepo and cnf/localrepo should not be checked in other than the original index.*. 
+In addition files in the cnf/releaserepo, cnf/buildrepo, cnf/cache and cnf/localrepo should not be checked in other than the original index.*. 
+
+_We need to discuss the policy for individual project dependencies and how we should deal with those_
