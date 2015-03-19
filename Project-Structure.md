@@ -15,4 +15,6 @@ The root of each project should contain a .gitignore file with the following ite
 
 In addition files in the cnf/releaserepo, cnf/buildrepo, cnf/cache and cnf/localrepo should not be checked in other than the original index.*. 
 
+PackageInfo files should be committed for exported packages.  This allows use to version the package information correctly across projects.
+
 _We need to discuss the policy for individual project dependencies and how we should deal with those_
