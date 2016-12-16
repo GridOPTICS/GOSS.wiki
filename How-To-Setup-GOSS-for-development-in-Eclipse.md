@@ -1,10 +1,10 @@
 1. Install java 8 sdk
 1. Install new version of eclipse ee (luna currently)
 1. Install from eclipse marketplace bndtools and amdatu
-1. Fork GOSS into your own github repository
+1. Clone or Fork GOSS into your own github repository  https://github.com/GridOPTICS/GOSS.git 
 1. Checkout your GOSS repository
-1. Setup GOSS checked out location as the workspace in eclipse
-1. Import checked out project as Existing Project into Workspace
+1. Set eclipse workspace location to the new GOSS checked out location 
+1. Import checked out projects as Existing Project into Workspace
 1. Open bndtool perspective
 
 Now you can make changes to the development code.
